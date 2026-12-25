@@ -9,6 +9,7 @@ import type {
   UserState,
 } from '../features/garden/types';
 import { exportFormats, harvestUnits, nutrientLevels, soilTextures } from './domainOptions';
+import { withNewFrostDates } from './frostDates';
 import type { SmartDraft } from './inference/types';
 import { appVersion, gitCommit } from './version';
 
@@ -27,8 +28,8 @@ export const defaultState: UserState = {
     latitude: 44.43225,
     longitude: 26.10626,
     timezone: 'Europe/Bucharest',
-    lastFrost: '04-10',
-    firstFrost: '10-30',
+    lastFrost: '04-29',
+    firstFrost: '10-13',
     bedAreaM2: 8,
     containers: 6,
     sunlightHours: 6,
@@ -203,10 +204,14 @@ export function createStateEnvelope(
 export function parseStateEnvelope(value: unknown): StateEnvelope {
   const envelope = stateEnvelopeSchema.safeParse(value);
   if (envelope.success) {
-    return envelope.data;
+    const { state, app_version: savedWith } = envelope.data;
+    return { ...envelope.data, state: withNewFrostDates(state, savedWith) };
   }
 
-  return createStateEnvelope(parseLegacyState(value), new Date(0).toISOString());
+  return createStateEnvelope(
+    withNewFrostDates(parseLegacyState(value), '0'),
+    new Date(0).toISOString(),
+  );
 }
 
 export function normalizeUserState(value: unknown): UserState {

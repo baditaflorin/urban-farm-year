@@ -132,6 +132,12 @@ export function ProfilePanel({ locations, meta, state, updateState, reset }: Pro
         />
       </div>
 
+      <p className="text-sm text-ink/65">
+        City dates are the safe ones: in at most 1 year of 10 it froze later in spring or earlier in
+        autumn (NOAA weather stations, 1996–2026). Los Angeles, San Diego and Phoenix keep a rough
+        date, because it rarely freezes there.
+      </p>
+
       <div className="metric-row">
         <SunMedium size={18} aria-hidden="true" />
         <span>Daylight</span>

@@ -10,8 +10,8 @@
       "longitude": 13.41053,
       "population": 3644826,
       "timezone": "Europe/Berlin",
-      "default_last_frost": "04-25",
-      "default_first_frost": "10-25"
+      "default_last_frost": "04-22",
+      "default_first_frost": "10-17"
     },
     {
       "geoname_id": "2988507",
@@ -22,8 +22,8 @@
       "longitude": 2.3488,
       "population": 2138551,
       "timezone": "Europe/Paris",
-      "default_last_frost": "04-05",
-      "default_first_frost": "11-10"
+      "default_last_frost": "04-20",
+      "default_first_frost": "10-20"
     },
     {
       "geoname_id": "2643743",
@@ -34,8 +34,8 @@
       "longitude": -0.12574,
       "population": 8961989,
       "timezone": "Europe/London",
-      "default_last_frost": "04-10",
-      "default_first_frost": "11-05"
+      "default_last_frost": "04-15",
+      "default_first_frost": "10-28"
     },
     {
       "geoname_id": "683506",
@@ -46,8 +46,8 @@
       "longitude": 26.10626,
       "population": 1877155,
       "timezone": "Europe/Bucharest",
-      "default_last_frost": "04-10",
-      "default_first_frost": "10-30"
+      "default_last_frost": "04-29",
+      "default_first_frost": "10-13"
     },
     {
       "geoname_id": "4930956",
@@ -58,8 +58,8 @@
       "longitude": -71.05977,
       "population": 675647,
       "timezone": "America/New_York",
-      "default_last_frost": "04-25",
-      "default_first_frost": "10-25"
+      "default_last_frost": "04-12",
+      "default_first_frost": "11-03"
     },
     {
       "geoname_id": "4887398",
@@ -70,7 +70,7 @@
       "longitude": -87.65005,
       "population": 2746388,
       "timezone": "America/Chicago",
-      "default_last_frost": "05-05",
+      "default_last_frost": "04-21",
       "default_first_frost": "10-20"
     },
     {
@@ -82,8 +82,8 @@
       "longitude": -104.9847,
       "population": 715522,
       "timezone": "America/Denver",
-      "default_last_frost": "05-10",
-      "default_first_frost": "10-05"
+      "default_last_frost": "05-14",
+      "default_first_frost": "09-25"
     },
     {
       "geoname_id": "4699066",
@@ -94,8 +94,8 @@
       "longitude": -95.36327,
       "population": 2304580,
       "timezone": "America/Chicago",
-      "default_last_frost": "02-20",
-      "default_first_frost": "12-05"
+      "default_last_frost": "02-21",
+      "default_first_frost": "12-17"
     },
     {
       "geoname_id": "5368361",
@@ -118,8 +118,8 @@
       "longitude": -74.00597,
       "population": 8804190,
       "timezone": "America/New_York",
-      "default_last_frost": "04-15",
-      "default_first_frost": "11-10"
+      "default_last_frost": "04-10",
+      "default_first_frost": "11-09"
     },
     {
       "geoname_id": "4560349",
@@ -130,8 +130,8 @@
       "longitude": -75.16379,
       "population": 1603797,
       "timezone": "America/New_York",
-      "default_last_frost": "04-20",
-      "default_first_frost": "10-30"
+      "default_last_frost": "04-11",
+      "default_first_frost": "11-06"
     },
     {
       "geoname_id": "5308655",
@@ -166,8 +166,8 @@
       "longitude": -122.33207,
       "population": 737015,
       "timezone": "America/Los_Angeles",
-      "default_last_frost": "03-25",
-      "default_first_frost": "11-15"
+      "default_last_frost": "04-03",
+      "default_first_frost": "10-29"
     },
     {
       "geoname_id": "4140963",
@@ -178,8 +178,8 @@
       "longitude": -77.03637,
       "population": 689545,
       "timezone": "America/New_York",
-      "default_last_frost": "04-10",
-      "default_first_frost": "11-05"
+      "default_last_frost": "04-06",
+      "default_first_frost": "11-09"
     }
   ]
 }

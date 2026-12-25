@@ -1,10 +1,10 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-05-08T09:31:32Z",
-  "source_commit": "7183faf",
+  "generated_at": "2026-12-25T16:41:17Z",
+  "source_commit": "70a0fa2",
   "input_checksums": {
     "crops.csv": "8247ccd955461fd249a0e058c1b058667705f661d2eb7a92f6e213ff940988e9",
-    "geonames_seed.csv": "82d22ab57c66c639b72a0883821ca02e0df10b5e578519935cf451bf381ecc30"
+    "geonames_seed.csv": "78eb0e617e0f8cd8005c04e2639fd00e8a4f6bc59940254ab6ffdb2b872b3e90"
   },
   "artifacts": ["crops.json", "locations.json", "garden-data.meta.json"]
 }
